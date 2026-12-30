@@ -8,15 +8,18 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: Arial, sans-serif; background: #eef1f5; color: #222; padding: 20px; }
     .cv { max-width: 800px; margin: auto; background: #fff; }
+    .back-to-team { display: block; width: max-content; margin: 0 auto 12px; padding: 9px 16px; border-radius: 6px; background: #1f3a5f; color: #fff; font-weight: bold; text-decoration: none; }
+    .back-to-team:hover, .back-to-team:focus-visible { background: #294d7c; }
     header { background: #1f3a5f; color: #fff; padding: 30px; }
     header p { margin-top: 6px; }
     section { padding: 20px 30px; }
     h2 { color: #1f3a5f; border-bottom: 2px solid #1f3a5f; padding-bottom: 5px; margin-bottom: 10px; }
     ul { padding-left: 20px; line-height: 1.7; }
-    @media print { body { background: #fff; padding: 0; } header { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+    @media print { body { background: #fff; padding: 0; } .back-to-team { display: none; } header { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
   </style>
 </head>
 <body>
+  <a class="back-to-team" href="index.html">Retour à Team</a>
   <main class="cv">
     <header>
       <h1>Salah Eddine Sabir</h1>
